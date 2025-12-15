@@ -8,9 +8,9 @@ terraform {
 }
 
 provider "proxmox" {
- pm_api_url   = "https://192.168.88.10:8006/api2/json"
+ pm_api_url   = "https://api:8006/api2/json"
  pm_user      = "root@pam"
- pm_password  = "pemkot123"
+ pm_password  = "YourPasswordHere"
  pm_tls_insecure = true
 }
 
